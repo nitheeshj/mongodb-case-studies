@@ -1,0 +1,5 @@
+[
+  { "name": "dosa", "price": 40, "tags": ["spicy"], "available": true },
+  { "name": "idli", "price": 30, "tags": ["soft"], "available": true },
+  { "name": "puri", "price": 50, "tags": ["fried"], "available": true }
+]

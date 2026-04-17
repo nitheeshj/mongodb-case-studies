@@ -1,0 +1,60 @@
+[
+  {
+    "movie": "Edge of Tomorrow",
+    "genre": "Sci-Fi",
+    "country": "USA",
+    "views": 15000,
+    "rating": 8.2,
+    "year": 2024
+  },
+  {
+    "movie": "Inception",
+    "genre": "Sci-Fi",
+    "country": "USA",
+    "views": 12000,
+    "rating": 8.8,
+    "year": 2024
+  },
+
+  {
+    "movie": "Avengers",
+    "genre": "Action",
+    "country": "USA",
+    "views": 7000,
+    "rating": 7.9,
+    "year": 2024
+  },
+  {
+    "movie": "John Wick",
+    "genre": "Action",
+    "country": "USA",
+    "views": 6000,
+    "rating": 7.8,
+    "year": 2024
+  },
+  {
+    "movie": "The Dark Knight",
+    "genre": "Action",
+    "country": "USA",
+    "views": 5000,
+    "rating": 9.0,
+    "year": 2024
+  },
+
+  {
+    "movie": "Parasite",
+    "genre": "Drama",
+    "country": "South Korea",
+    "views": 4000,
+    "rating": 8.5,
+    "year": 2024
+  },
+  {
+    "movie": "Joker",
+    "genre": "Drama",
+    "country": "USA",
+    "views": 3000,
+    "rating": 8.4,
+    "year": 2024
+  }
+]
